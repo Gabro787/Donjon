@@ -1,0 +1,14 @@
+# fichiers compilés
+*.exe
+*.out
+*.o
+
+# dossiers build
+build/
+
+# fichiers temporaires
+*.log
+*.tmp
+
+# VSCode (optionnel)
+.vscode/
