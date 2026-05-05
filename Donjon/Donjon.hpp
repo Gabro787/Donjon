@@ -24,7 +24,24 @@ public:
     void genererLabyrinthe(int x, int y, std::vector<std::vector<bool>>& visite);
     void placerElements();
 
+    Case* getCase(int x, int y);
+    void setCase(int x, int y, Case* c);
+
+    std::pair<int,int> getEntree() const;
+    std::pair<int,int> getSortie() const;
+
     bool estDansBornes(int x, int y) const;
+
+    void afficher(int joueurX, int joueurY) const;
+
+    
+
+    void afficherAvecChemin(const std::vector<std::pair<int,int>>& chemin,
+                            int joueurX, int joueurY) const;
+
+    int getLargeur() const;
+    int getHauteur() const;
+
 
     // pathfinding (plus tard)
     std::vector<std::pair<int,int>> trouverChemin();
