@@ -9,4 +9,4 @@ Projet de M1 - Programmation C++
 - Placement d'éléments (trésor, monstre, piège)
 
 ## Compilation
-g++ main.cpp Donjon/Donjon.cpp Factory/CaseFactory.cpp -o main
+g++ main.cpp Donjon/Donjon.cpp Factory/CaseFactory.cpp Aventurier/Aventurier.cpp -o main
