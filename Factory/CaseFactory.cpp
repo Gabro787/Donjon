@@ -6,8 +6,11 @@
 #include "../Case/Monstre.hpp"
 #include "../Case/Piege.hpp"
 
+// Crée dynamiquement une case selon le type demandé.
 Case* CaseFactory::creerCase(TypeCase type) {
+
     switch(type) {
+
         case TypeCase::MUR:
             return new Mur();
 

@@ -3,7 +3,7 @@
 
 #include "../Case/Case.hpp"
 
-// Enum des types de cases
+// Enumération représentant les différents types de cases du donjon.
 enum class TypeCase {
     MUR,
     PASSAGE,
@@ -12,8 +12,12 @@ enum class TypeCase {
     PIEGE
 };
 
+// Factory responsable de la création des différentes cases.
+// Elle centralise l'instanciation des objets dérivés de Case.
 class CaseFactory {
 public:
+
+    // FOnction qui crée dynamiquement une case selon le type demandé.
     static Case* creerCase(TypeCase type);
 };
 
